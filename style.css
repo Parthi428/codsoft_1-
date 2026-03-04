@@ -1,0 +1,107 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#6a11cb,#2575fc);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  background:white;
+  width:360px;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+  overflow:hidden;
+  position:relative;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+  color:#333;
+}
+
+input, select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #ccc;
+  transition:0.3s;
+}
+
+input:focus, select:focus{
+  border-color:#6a11cb;
+  outline:none;
+  box-shadow:0 0 8px rgba(106,17,203,0.3);
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#6a11cb,#2575fc);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:10px;
+  transition:0.3s;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+.progress{
+  height:5px;
+  background:#eee;
+  border-radius:10px;
+  margin-bottom:20px;
+  overflow:hidden;
+}
+
+.progress-bar{
+  height:5px;
+  width:0%;
+  background:linear-gradient(135deg,#6a11cb,#2575fc);
+  transition:0.4s;
+}
+
+.step{
+  display:none;
+  animation:fade 0.4s ease-in-out;
+}
+
+.step.active{
+  display:block;
+}
+
+@keyframes fade{
+  from{opacity:0; transform:translateX(20px);}
+  to{opacity:1; transform:translateX(0);}
+}
+
+.error{
+  color:red;
+  font-size:13px;
+  margin-top:5px;
+}
+
+.success{
+  text-align:center;
+  animation:fade 0.5s ease-in-out;
+}
+
+.success h3{
+  color:#6a11cb;
+  margin-bottom:10px;
+}

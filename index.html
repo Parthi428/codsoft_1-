@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+ 
+  <div class="step active">
+    <h2>Create Account</h2>
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email Address">
+    <div class="error" id="error1"></div>
+    <button onclick="nextStep(1)">Next</button>
+  </div>
+
+ 
+  <div class="step">
+    <h2>Personalize</h2>
+    <select id="location">
+      <option value="">Select Location</option>
+      <option>India</option>
+      <option>USA</option>
+      <option>UK</option>
+      <option>Canada</option>
+    </select>
+
+    <select id="interest">
+      <option value="">Select Interest</option>
+      <option>Technology</option>
+      <option>Sports</option>
+      <option>Music</option>
+      <option>Business</option>
+    </select>
+
+    <div class="error" id="error2"></div>
+    <button onclick="nextStep(2)">Next</button>
+  </div>
+
+  <div class="step">
+    <h2>Secure Your Account</h2>
+    <input type="password" id="password" placeholder="Create Password">
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+    <div class="error" id="error3"></div>
+    <button onclick="completeSignup()">Sign Up</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
